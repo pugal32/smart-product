@@ -1,0 +1,261 @@
+:root {
+    --navy: #10052b;
+    --purple: #4b0da8;
+    --purple-light: #7c2cff;
+    --orange: #ff7a18;
+    --pink: #ff3d81;
+    --white: #ffffff;
+    --muted: #c9bce8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--navy);
+    color: var(--white);
+    line-height: 1.6;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 6%;
+    background: rgba(40, 11, 72, 0.85);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.logo span,
+.footer span {
+    color: var(--orange);
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+    letter-spacing: 1px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    color: var(--orange);
+}
+
+
+
+
+.hero {
+    padding: 80px 8%;
+    text-align: center;
+    background:  radial-gradient(circle at top, #4b0da8 0%, #10052b 65%);
+      
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.badge {
+    color: var(--orange);
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin-top: 20px;
+}
+
+.hero h1 span {
+    background: linear-gradient(90deg, var(--orange), var(--pink));
+   
+    color: transparent;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 20px auto 0;
+    color: var(--muted);
+    font-size: 17px;
+}
+
+
+.products-section {
+    padding: 70px 6%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: 35px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    margin-top: 10px;
+}
+
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
+
+
+
+
+.product-card {
+    position: relative;
+    background: linear-gradient(145deg, #21113f, #160b2d);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.35s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--orange);
+    box-shadow: 0 15px 35px rgba(255,122,24,0.15);
+}
+
+.discount {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: linear-gradient(90deg, var(--orange), var(--pink));
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    z-index: 2;
+}
+
+
+
+.product-image {
+    height: 250px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+ 
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: 0.4s;
+    
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.08);
+}
+
+
+
+.product-info {
+    padding: 25px;
+}
+
+.product-info h2 {
+    font-size: 20px;
+    min-height: 60px;
+}
+
+.rating {
+    color: #ffd166;
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+.price {
+    color: var(--orange);
+    font-size: 28px;
+    margin-top: 10px;
+}
+
+.product-info del {
+    color: #9d91b8;
+    font-size: 14px;
+}
+
+.specs {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.specs p {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 7px 0;
+}
+
+
+
+.compare-btn {
+    width: 100%;
+    margin-top: 20px;
+    padding: 13px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(90deg, var(--purple-light), var(--pink));
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.compare-btn:hover {
+    box-shadow: 0 0 20px rgba(255,61,129,0.4);
+    transform: translateY(-2px);
+}
+
+
+
+
+.footer {
+    text-align: center;
+    padding: 40px;
+    background: #180a32;
+    border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.footer p {
+    color: var(--muted);
+    margin-top: 8px;
+}

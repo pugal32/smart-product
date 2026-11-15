@@ -1,9 +1,10 @@
 
 :root {
-  --navy: #380a54;
+  --navy: #10052b;;
   --navy-2: #020757;
+  --purple: #4b0da8;
   --cyan: #ff7a18;
-  --purple: #ff3d81;
+  --purple2: #ff3d81;
   --white: #ffffff;
   --muted: #d5d3d7;
 
@@ -24,21 +25,24 @@ body {
 
 img {
   max-width: 100%;
-  display: block;
+
 }
 
-
+/* 
 .home {
   background:var(--navy);
-  padding-bottom: 60px;
-}
-
+} */
+/* .home_logo {
+   font-size: 27px;
+    font-weight: bold;
+} */
 
 .navbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 18px 6%;
+  gap:25px;
+  padding: 20px 6%;
   background: rgba(40, 11, 72, 0.85);
   border-bottom: 1px solid rgba(65, 68, 243, 0.08);
   position: sticky;
@@ -50,6 +54,7 @@ img {
   font-size: 26px;
   font-weight: 800;
   letter-spacing: 0.5px;
+  
 }
 
 .logo span {
@@ -62,6 +67,7 @@ img {
 }
 
 .nav-links a {
+  text-transform: uppercase;
   color: var(--muted);
   text-decoration: none;
   font-size: 14px;
@@ -116,10 +122,9 @@ p.one {
      display:grid;
      margin-top: 10%;
      grid-template-columns: repeat(2,minmax(300px,2fr));
-     max-width: 50rem;
-  
+     max-width: 800px;
      column-gap: 25%;
-     padding-left: 20%;
+    padding-left: 20%;
     
 }
 .image_item {
@@ -139,7 +144,7 @@ p.one {
   box-shadow: 0 10px 30px rgba(255, 122, 24, 0.2);
 }
 
- .image_item img {
+ .image_item img  {
   width: 150%;
   height: 200px;
   object-fit: contain;
@@ -166,6 +171,9 @@ p.one {
   z-index: 1;
   z-index: ;
 } */ 
+ .image_item > p{
+    text-transform: uppercase
+ }
  .icon {
   width: 10px;
   height: 10px;
@@ -289,3 +297,29 @@ p.one {
   justify-content: center;
   align-items: end;
 } */
+.view-image {
+  display: grid;
+  grid-template-columns:repeat(2,minmax(200px,1fr));
+  padding: 20px; 
+  /* border-radius: 60px; */
+    
+    
+}
+.view-image > img{
+
+  width: 600px;
+  height: 600px;
+}
+
+.view-image :hover{
+  transform: translateY(-6px);
+  box-shadow: 0 0 20px hsla(263, 100%, 59%, 0.35);
+}
+button{
+  margin-top: 20px;
+  margin-left: 40%;
+  padding: 30px;
+  border-radius: 15px;
+  background-color: #ff3d81;
+  border: 0px;
+}
