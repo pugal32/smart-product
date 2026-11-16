@@ -69,8 +69,9 @@ body {
 .hero {
     padding: 80px 8%;
     text-align: center;
-    background:  radial-gradient(circle at top, #4b0da8 0%, #10052b 65%);
-      
+    
+    /* background:  radial-gradient(circle at top, #4b0da8 0%, #10052b 65%);
+       */
 }
 
 .hero-content {
