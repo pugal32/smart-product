@@ -1,11 +1,12 @@
 :root {
-    --navy: #10052b;
-    --purple: #4b0da8;
-    --purple-light: #7c2cff;
-    --orange: #ff7a18;
-    --pink: #ff3d81;
-    --white: #ffffff;
-    --muted: #c9bce8;
+    --bg: #eef3f0;
+    --ink: #10231f;
+    --deep: #0f3d33;
+    --muted: #56695f;
+    --card: #ffffff;
+    --line: #d3ddd7;
+    --win: #ffc83d;
+    --drop: #ff5a4e;
 }
 
 * {
@@ -15,19 +16,19 @@
 }
 
 body {
-    background: var(--navy);
-    color: var(--white);
-    line-height: 1.6;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'DM Sans', 'Segoe UI', Arial, sans-serif;
 }
-
 
 .navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 20px 6%;
-    background: rgba(40, 11, 72, 0.85);
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    background: rgba(238, 243, 240, 0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
     position: sticky;
     top: 0;
     z-index: 10;
@@ -38,9 +39,14 @@ body {
     font-weight: 800;
 }
 
-.logo span,
+.logo span {
+    background: var(--win);
+    padding: 0 8px;
+    border-radius: 8px;
+}
+
 .footer span {
-    color: var(--orange);
+    color: var(--win);
 }
 
 .nav-links {
@@ -60,18 +66,13 @@ body {
 
 .nav-links a:hover,
 .nav-links .active {
-    color: var(--orange);
+    color: var(--ink);
+    border-bottom-color: var(--win);
 }
-
-
-
 
 .hero {
     padding: 80px 8%;
     text-align: center;
-    
-    /* background:  radial-gradient(circle at top, #4b0da8 0%, #10052b 65%);
-       */
 }
 
 .hero-content {
@@ -80,7 +81,7 @@ body {
 }
 
 .badge {
-    color: var(--orange);
+    color: var(--drop);
     letter-spacing: 3px;
     font-size: 12px;
     font-weight: bold;
@@ -93,8 +94,9 @@ body {
 }
 
 .hero h1 span {
-    background: linear-gradient(90deg, var(--orange), var(--pink));
-   
+    background: linear-gradient(90deg, var(--drop), #ffb300);
+
+    background-clip: text;
     color: transparent;
 }
 
@@ -104,7 +106,6 @@ body {
     color: var(--muted);
     font-size: 17px;
 }
-
 
 .products-section {
     padding: 70px 6%;
@@ -124,20 +125,16 @@ body {
     margin-top: 10px;
 }
 
-
 .product-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 30px;
 }
 
-
-
-
 .product-card {
     position: relative;
-    background: linear-gradient(145deg, #21113f, #160b2d);
-    border: 1px solid rgba(255,255,255,0.08);
+    background: var(--card);
+    border: 1px solid var(--line);
     border-radius: 20px;
     overflow: hidden;
     transition: 0.35s;
@@ -145,15 +142,16 @@ body {
 
 .product-card:hover {
     transform: translateY(-8px);
-    border-color: var(--orange);
-    box-shadow: 0 15px 35px rgba(255,122,24,0.15);
+    border-color: var(--ink);
+    box-shadow: 0 18px 34px rgba(16, 35, 31, 0.15);
 }
 
 .discount {
     position: absolute;
     top: 15px;
     left: 15px;
-    background: linear-gradient(90deg, var(--orange), var(--pink));
+    background: var(--drop);
+    color: #fff;
     padding: 6px 12px;
     border-radius: 20px;
     font-size: 11px;
@@ -161,16 +159,13 @@ body {
     z-index: 2;
 }
 
-
-
 .product-image {
     height: 250px;
     padding: 25px;
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: #ffffff;
- 
+    background-color: #f6f9f7;
 }
 
 .product-image img {
@@ -178,18 +173,15 @@ body {
     height: 100%;
     object-fit: contain;
     transition: 0.4s;
-    
 }
 
 .product-card:hover .product-image img {
     transform: scale(1.08);
 }
 
-
-
 .product-info {
-    padding: 25px;
-}
+    padding: 30px;
+    }
 
 .product-info h2 {
     font-size: 20px;
@@ -197,26 +189,26 @@ body {
 }
 
 .rating {
-    color: #ffd166;
+    color: #e6a100;
     font-size: 13px;
     margin: 8px 0;
 }
 
 .price {
-    color: var(--orange);
+    color: var(--deep);
     font-size: 28px;
     margin-top: 10px;
 }
 
 .product-info del {
-    color: #9d91b8;
+    color: #8a9a92;
     font-size: 14px;
 }
 
 .specs {
     margin-top: 20px;
     padding-top: 15px;
-    border-top: 1px solid rgba(255,255,255,0.1);
+    border-top: 1px solid var(--line);
 }
 
 .specs p {
@@ -225,15 +217,13 @@ body {
     margin: 7px 0;
 }
 
-
-
 .compare-btn {
     width: 100%;
     margin-top: 20px;
     padding: 13px;
     border: none;
     border-radius: 10px;
-    background: linear-gradient(90deg, var(--purple-light), var(--pink));
+    background: var(--ink);
     color: white;
     font-size: 14px;
     font-weight: bold;
@@ -242,21 +232,19 @@ body {
 }
 
 .compare-btn:hover {
-    box-shadow: 0 0 20px rgba(255,61,129,0.4);
+    background: var(--deep);
+    box-shadow: 0 6px 0 rgba(16, 35, 31, 0.2);
     transform: translateY(-2px);
 }
-
-
-
 
 .footer {
     text-align: center;
     padding: 40px;
-    background: #180a32;
-    border-top: 1px solid rgba(255,255,255,0.08);
+    background: var(--ink);
+    color: #fff;
 }
 
 .footer p {
-    color: var(--muted);
+    color: #a9bbb2;
     margin-top: 8px;
 }

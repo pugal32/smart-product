@@ -1,4 +1,15 @@
-<!DOCTYPE html><html lang="en"><head>
+<!DOCTYPE html>
+<html lang="en"><script>
+function initFreshdesk() {
+  window.fdWidget.init({
+    token: "01M8BXYXEHGRF74T60XV7MHZPH",
+    host: "https://pugazhendhisrikanthan-help.freshdesk.com",
+    widgetId: "01M8BXZ013232NK9CZA83SCBKN"
+  });
+}
+
+function initialize(i,t){var e;i.getElementById(t)?initFreshdesk():((e=i.createElement("script")).id=t,e.async=!0,e.src="https://pugazhendhisrikanthan-help.freshdesk.com/webchat/js/widget.js",e.onload=initFreshdesk,i.head.appendChild(e))}function initiateCall(){initialize(document,"Freshdesk-js-sdk")}window.addEventListener?window.addEventListener("load",initiateCall,!1):window.attachEvent("load",initiateCall,!1);
+</script><head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0"><title>SmartProduct | Gaming Phone Comparison</title>
 
@@ -10,15 +21,14 @@
 
 <nav class="navbar">
 
-    <div class="logo">
+    <div class="logo"><a  class="icon" href="file:///C:/Users/PugazhendhiSrikantha/Documents/smart_product/index.html" style="text-decoration: none;">
         Smart<span>Product</span>
-    </div>
+    </div></a>
 
       <nav class="nav-links">
-            <a href="smartphone.html">SMARTPHONES</a>
-            <a href="earbuds.html" class="active">EARBUDS</a>
-            <a href="../index.html">🏠</a>
-
+            <a href="../pages/smartphone.html">SMARTPHONES</a>
+            <a href="../pages/earboat.html" class="active">EARBUDS</a>
+          
     </div>
 
 </nav>
@@ -279,5 +289,11 @@
 
 
 </div>
+</div>
 
-</div></body></html>
+  <footer class="footer">
+        <h2>Smart<span>Product</span></h2>
+        <p>Choose smart. Buy better.</p>
+    </footer>
+
+</body></html>

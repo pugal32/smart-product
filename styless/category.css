@@ -17,7 +17,7 @@ body {
 
   background: var(--navy);
   color: var(--white);
-  line-height: 1.5;
+
  
 }
 
@@ -105,6 +105,19 @@ body {
 .first ul{
    list-style: none; }
 .first li a{ 
-  color: #b7a6cc; text-decoration: none; display: block; padding: 5px 0; }
+  color: #b7a6cc; text-decoration: none; 
+  display: block;
+   padding: 5px 0; }
 .first li a:hover{
   color: #fff; }
+.footer {
+    text-align: center;
+    padding: 40px;
+    background: #180a32;
+    border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.footer p {
+    color: orange;
+    margin-top: 8px;
+}

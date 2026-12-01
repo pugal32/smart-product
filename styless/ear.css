@@ -20,7 +20,7 @@ body {
 
   background: var(--navy);
   color: var(--white);
-  line-height: 1.5;
+
 }
 
 
@@ -74,4 +74,15 @@ body {
 .nav-links a:hover {
   color: var(--white);
   border-bottom-color: var(--cyan);
+}
+.footer {
+    text-align: center;
+    padding: 40px;
+    background: #180a32;
+    border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.footer p {
+    color: orange;
+    margin-top: 8px;
 }

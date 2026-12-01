@@ -1,6 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
+<script>
+function initFreshdesk() {
+  window.fdWidget.init({
+    token: "01M7Q5FVPZ1JWKJ0Y3FATKXM4T",
+    host: "https://pugazhendhisrikanthan.freshdesk.com",
+    widgetId: "01M7Q5G03KAXM6X0TCHZXZYF1A"
+  });
+}
 
+function initialize(i,t){var e;i.getElementById(t)?initFreshdesk():((e=i.createElement("script")).id=t,e.async=!0,e.src="https://pugazhendhisrikanthan.freshdesk.com/webchat/js/widget.js",e.onload=initFreshdesk,i.head.appendChild(e))}function initiateCall(){initialize(document,"Freshdesk-js-sdk")}window.addEventListener?window.addEventListener("load",initiateCall,!1):window.attachEvent("load",initiateCall,!1);
+</script>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,28 +19,19 @@
   <link rel="icon" href="../smart_product/image/1311423.png">
 
   <link rel="stylesheet" href="styless/styles.css">
+
 </head>
+<header class="navbar">
+    <div class="logo">🛒 Smart<span>Product</span>
 
-<body>
-  <div class="home">
-
-    <nav class="navbar">
-
-      <div class="logo">
-        Smart<span>Product</span>
-      </div>
-
-      <div class="nav-links">
-        <a href="pages\category.html">CATEGORIES</a>
-        <a href="pages\smartphone.html">SMARTPHONES</a>
-           <a href="../smart_product/pages/earboat.html">EARBUDS</a>
-          <a  class="icon" href="../smart_product/index.html">🏠</a>
-          
+    </div>    <nav class="nav-links">
       
-
-      </div>
-
+        <a href="./pages/smartphone.html" >SMARTPHONES</a>
+           <a href="./pages/earboat.html">EARBUDS</a>
+        
+     
     </nav>
+</header>
     <!-- <video autoplay muted loop >
        <source src="video1.mp4" type="video/mp4"> 
     </video> -->
@@ -50,13 +51,14 @@ A single objective..</h1>
       </div>
     </section>
   </div>
-  <a href="../smart_product/pages/game_m.html">
-  <button> game </button>
-  <a href="../smart_product/pages/camer_sam_26.html">
-    <button>camera</button>
+ <div class="button">
+  <a class="button game" href="../smart_product/pages/game_m.html">
+    <span class="ic">🎮</span>Game <span class="ar">→</span>
   </a>
+  <a class="button cam" href="../smart_product/pages/camer_sam_26.html">
+    <span class="ic">📷</span>Camera <span class="ar">→</span>
   </a>
-<br>
+</div>
   <div class="one">
     <div class="images">
       <div class="image_item">
@@ -118,9 +120,9 @@ A single objective..</h1>
   <p class="sub">Every comparison is built to answer one question: which one should I buy?</p>
 
   <div class="stats">
-    <div class="stat"></b><span>products listed</span></div>
-    <div class="stat"></b><span>categories</span></div>
-    <div class="stat"></b><span>years of experience</span></div>
+    <div class="stat"><span>products listed</span></div>
+    <div class="stat"><span>categories</span></div>
+    <div class="stat"><span>years of experience</span></div>
   </div>
 
   <div class="why">
@@ -129,7 +131,7 @@ A single objective..</h1>
     <div><i>💰</i><h3>Best price first</h3><p>See the real discount against the M.R.P before you spend.</p></div>
   </div>
 
-  <div class="cta">
+  <div class="highlighted">
     <h3>Ready to pick your next phone?</h3>
     <p>Choose any two and see the winner in seconds.</p>
 
@@ -137,21 +139,14 @@ A single objective..</h1>
   </div>
  
 </section>
-  <!-- <a class="btn" href="smartphone.html">Start comparing</a>
-    </div> -->
+
+  <footer class="footer">
+        <h2>Smart<span>Product</span></h2>
+        <p>Choose smart. Buy better.</p>
+    </footer>
+  <a class="btn" href="smartphone.html">Start comparing</a>
+    </div> 
       
-  <!-- <div class="ool">
-  <div class="ol">
-      <p>adda gommala</p>
   </div>
-  New product / Nothing Phone (4b) -->
-<div class="view-image">
-  <img src="../smart_product/image/z-flip.webp">
-  <img src="../smart_product/image/BOAT_161.webp">
-  <img src="../smart_product/image/latest.webp">
-
-</div>
-</div>
 </body>
-
 </html>
