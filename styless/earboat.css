@@ -26,8 +26,8 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 20px 6%;
-    background: rgba(238, 243, 240, 0.92);
-    backdrop-filter: blur(8px);
+    background: rgb(238, 243, 240);
+   
     border-bottom: 1px solid var(--line);
     position: sticky;
     top: 0;

@@ -29,9 +29,9 @@ img { max-width: 100%; }
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px 24px;
+  
   padding: 14px 6%;
-  background: rgba(238, 243, 240, 0.92);
+  background: rgb(238, 243, 240);
   border-bottom: 1px solid var(--line);
   text-decoration: none;
 }
@@ -52,10 +52,10 @@ img { max-width: 100%; }
 
 .nav-links {
   display: flex;
-  align-items: center;
+  /* align-items: center;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 6px; */
 }
 
 .nav-links a {
@@ -66,7 +66,7 @@ img { max-width: 100%; }
   text-decoration: none;
   color: var(--muted);
   border-radius: 999px;
-  transition: 0.2s;
+  
 }
 
 .nav-links a:hover {
@@ -246,7 +246,7 @@ img { max-width: 100%; }
 
 .about-card p {
     color: #555;
-    line-height: 1.7;
+    /* line-height: 1.7; */
 }
 
 

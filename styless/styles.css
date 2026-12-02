@@ -29,11 +29,9 @@ img { max-width: 100%; }
   display: flex;
   align-items: center;
   justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 12px 24px;
   padding: 14px 6%;
-  background: rgba(238, 243, 240, 0.92);
-  /* backdrop-filter: blur(8px); */
+  background: rgb(238, 243, 240);
+
   border-bottom: 1px solid var(--line);
 }
 
@@ -42,7 +40,6 @@ img { max-width: 100%; }
   font-weight: 800;
   text-decoration: none;
   color: var(--ink);
-  /* white-space: nowrap; */
 }
 
 .logo span {
@@ -53,10 +50,6 @@ img { max-width: 100%; }
 
 .nav-links {
   display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 6px;
 }
 
 .nav-links a {
@@ -234,7 +227,7 @@ p.one {
   height: auto;
   max-width: 600px;
   border-radius: 16px;
-  transition: 0.3s;
+
 }
 
 .view-image img:hover {
